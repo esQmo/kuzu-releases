@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kuzu — Trouvez et réservez hôtels &amp; passages sur Android</title>
+  <meta name="description" content="Découvrez les hôtels, motels et passages abordables autour de vous. Réservez sur Android avec Mobile Money ou paiement sur place." />
+  <meta property="og:title" content="Kuzu — Hôtels, motels et passages" />
+  <meta property="og:description" content="Téléchargez l'APK Android officiel de Kuzu pour explorer la carte, comparer les tarifs et réserver." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="assets/kuzu-logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <img src="assets/kuzu-logo.svg" alt="Kuzu logo" />
+        <span class="brand-name">Kuzu</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#features" data-i18n="nav_features">Fonctionnalités</a>
+        <a href="#screenshots" data-i18n="nav_screenshots">Aperçu</a>
+        <a href="#install" data-i18n="nav_install">Installation</a>
+        <a href="#faq" data-i18n="nav_faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn active" data-lang="fr">FR</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <a href="https://github.com/esQmo/kuzu-releases/releases/latest/download/kuzu-release.apk" class="btn btn-primary btn-sm" data-download-apk data-i18n="nav_download">
+          Télécharger
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="release-pill">
+            <span class="release-dot" aria-hidden="true"></span>
+            <span id="release-pill-text" data-i18n="hero_badge_fallback">Bêta Android disponible</span>
+          </div>
+
+          <h1 data-i18n="hero_title">Trouvez et réservez hôtels, motels et passages près de vous.</h1>
+          <p class="hero-subtitle" data-i18n="hero_subtitle">
+            Kuzu vous aide à découvrir des hébergements abordables sur la carte, consulter les tarifs nuitée ou passage, payer par Mobile Money ou sur place, et réserver en quelques gestes.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="https://github.com/esQmo/kuzu-releases/releases/latest/download/kuzu-release.apk" class="btn btn-primary" data-download-apk>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                <polyline points="7 10 12 15 17 10"/>
+                <line x1="12" y1="15" x2="12" y2="3"/>
+              </svg>
+              <span data-i18n="hero_cta_download">Télécharger l'APK Android</span>
+            </a>
+            <a href="#install" class="btn btn-outline" data-i18n="hero_cta_install">Guide d'installation</a>
+          </div>
+
+          <div class="cta-sub">
+            <span id="apk-meta-line">kuzu-release.apk</span>
+            <span class="cta-sep" aria-hidden="true">•</span>
+            <a id="release-notes-link" href="https://github.com/esQmo/kuzu-releases/releases" target="_blank" rel="noopener" style="color: var(--primary); font-weight: 600;" data-i18n="hero_cta_github">
+              Notes de version
+            </a>
+          </div>
+
+          <div class="hero-meta-badges">
+            <span class="meta-chip" data-i18n="hero_chip_android">Android 5.0+</span>
+            <span class="meta-chip" data-i18n="hero_chip_payment">M-Pesa, Orange, Airtel, Afrimoney &amp; Sur place</span>
+            <span class="meta-chip" data-i18n="hero_chip_offline">Carte interactive &amp; mode hors ligne</span>
+          </div>
+        </div>
+
+        <div class="phone-stage">
+          <div class="phone-frame">
+            <div class="phone-notch" aria-hidden="true"></div>
+            <img
+              src="assets/screenshots/hero-map.png"
+              alt="Kuzu Android app map preview"
+              class="phone-real-img"
+              data-screenshot
+            />
+            <div class="phone-placeholder" data-fallback>
+              <div class="mock-map-grid">
+                <div class="mock-pin-row">
+                  <span class="mock-pin teal">$25</span>
+                  <span class="mock-pin">$45</span>
+                </div>
+                <div class="mock-pin-row" style="justify-content: center;">
+                  <span class="mock-pin bronze">$15 Passage</span>
+                </div>
+                <div class="mock-pin-row">
+                  <span class="mock-pin">$60</span>
+                  <span class="mock-pin teal">$30</span>
+                </div>
+              </div>
+              <div class="mock-sheet">
+                <div class="mock-sheet-handle"></div>
+                <div class="mock-cover">
+                  <span data-i18n="mock_card_badge">HÔTEL • PASSAGE</span>
+                  <span>★ 4.7</span>
+                </div>
+                <div class="mock-title">Hôtel Central</div>
+                <div class="mock-sub" data-i18n="mock_card_sub">à 1.4 km • 6 min • Mobile Money &amp; Sur place</div>
+                <div class="mock-cta" data-i18n="mock_card_cta">Voir détails &amp; réserver</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="feat_kicker">Pourquoi Kuzu</span>
+          <h2 data-i18n="feat_title">Pensé pour trouver vite, comparer clairement, et réserver sans friction.</h2>
+          <p data-i18n="feat_desc">Tout ce dont vous avez besoin pour un séjour d'une nuit ou un passage de quelques heures.</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="card">
+            <div class="feature-icon" aria-hidden="true">📍</div>
+            <h3 data-i18n="feat_1_title">Carte &amp; itinéraire réel</h3>
+            <p data-i18n="feat_1_desc">Repérez les établissements autour de vous, avec distance routière réelle, temps de trajet et aperçu rapide.</p>
+          </article>
+
+          <article class="card">
+            <div class="feature-icon teal" aria-hidden="true">🛏️</div>
+            <h3 data-i18n="feat_2_title">Nuitées &amp; Passages</h3>
+            <p data-i18n="feat_2_desc">Choisissez une nuitée complète, une catégorie de chambre ou un passage court séjour au tarif affiché.</p>
+          </article>
+
+          <article class="card">
+            <div class="feature-icon bronze" aria-hidden="true">💳</div>
+            <h3 data-i18n="feat_3_title">Paiement flexible</h3>
+            <p data-i18n="feat_3_desc">Réglez via Mobile Money (M-Pesa, Orange Money, Airtel Money, Afrimoney) ou directement sur place.</p>
+          </article>
+
+          <article class="card">
+            <div class="feature-icon" aria-hidden="true">🏨</div>
+            <h3 data-i18n="feat_4_title">Ajoutez ou revendiquez votre lieu</h3>
+            <p data-i18n="feat_4_desc">Propriétaires et communauté peuvent ajouter un établissement ou le revendiquer pour gérer réservations et tarifs.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Screenshots -->
+    <section id="screenshots" class="screenshots-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="shots_kicker">Aperçu de l'application</span>
+          <h2 data-i18n="shots_title">Une interface claire, fluide et conçue pour le mobile.</h2>
+          <p data-i18n="shots_desc">Remplacez les emplacements ci-dessous par vos captures dans website/assets/screenshots/ à tout moment.</p>
+        </div>
+
+        <div class="screenshots-grid">
+          <div class="shot-card">
+            <div class="shot-frame">
+              <img src="assets/screenshots/screen-map.png" alt="Map screenshot" data-screenshot />
+              <div class="shot-fallback" data-fallback>
+                <span class="shot-badge" data-i18n="shot_1_badge">1 • Carte</span>
+                <span style="font-size: 2rem;" aria-hidden="true">🗺️</span>
+                <span style="font-size: 0.78rem;">screen-map.png</span>
+              </div>
+            </div>
+            <h4 data-i18n="shot_1_title">Carte &amp; fiche rapide</h4>
+            <p data-i18n="shot_1_desc">Photos, équipements, distance et tarif dès le toucher d'un marqueur.</p>
+          </div>
+
+          <div class="shot-card">
+            <div class="shot-frame">
+              <img src="assets/screenshots/screen-details.png" alt="Hotel details screenshot" data-screenshot />
+              <div class="shot-fallback" data-fallback>
+                <span class="shot-badge" data-i18n="shot_2_badge">2 • Fiche lieu</span>
+                <span style="font-size: 2rem;" aria-hidden="true">🖼️</span>
+                <span style="font-size: 0.78rem;">screen-details.png</span>
+              </div>
+            </div>
+            <h4 data-i18n="shot_2_title">Galerie &amp; équipements</h4>
+            <p data-i18n="shot_2_desc">Galerie plein écran, avis vérifiés et contact direct.</p>
+          </div>
+
+          <div class="shot-card">
+            <div class="shot-frame">
+              <img src="assets/screenshots/screen-booking.png" alt="Booking flow screenshot" data-screenshot />
+              <div class="shot-fallback" data-fallback>
+                <span class="shot-badge" data-i18n="shot_3_badge">3 • Réservation</span>
+                <span style="font-size: 2rem;" aria-hidden="true">📅</span>
+                <span style="font-size: 0.78rem;">screen-booking.png</span>
+              </div>
+            </div>
+            <h4 data-i18n="shot_3_title">Nuitée ou Passage</h4>
+            <p data-i18n="shot_3_desc">Choix des dates, type de chambre et paiement en 3 étapes.</p>
+          </div>
+
+          <div class="shot-card">
+            <div class="shot-frame">
+              <img src="assets/screenshots/screen-owner.png" alt="Owner dashboard screenshot" data-screenshot />
+              <div class="shot-fallback" data-fallback>
+                <span class="shot-badge" data-i18n="shot_4_badge">4 • Gérance</span>
+                <span style="font-size: 2rem;" aria-hidden="true">⚙️</span>
+                <span style="font-size: 0.78rem;">screen-owner.png</span>
+              </div>
+            </div>
+            <h4 data-i18n="shot_4_title">Mes établissements</h4>
+            <p data-i18n="shot_4_desc">Gérez réservations, photos, disponibilités et statut.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Install Guide -->
+    <section id="install">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="install_kicker">Installation APK en 30 secondes</span>
+          <h2 data-i18n="install_title">Comment installer Kuzu sur votre téléphone Android</h2>
+          <p data-i18n="install_desc">En attendant la sortie sur Google Play, l'application est distribuée directement via APK officiel signé.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="card">
+            <span class="step-num">1</span>
+            <h3 data-i18n="step_1_title">Téléchargez l'APK</h3>
+            <p data-i18n="step_1_desc">Appuyez sur « Télécharger l'APK Android » ci-dessus pour récupérer le fichier officiel kuzu-release.apk.</p>
+          </div>
+
+          <div class="card">
+            <span class="step-num">2</span>
+            <h3 data-i18n="step_2_title">Autorisez votre navigateur</h3>
+            <p data-i18n="step_2_desc">À l'ouverture du fichier, Android demande d'autoriser l'installation depuis cette source (Paramètres → Autoriser).</p>
+          </div>
+
+          <div class="card">
+            <span class="step-num">3</span>
+            <h3 data-i18n="step_3_title">Installez et profitez</h3>
+            <p data-i18n="step_3_desc">Touchez Installer puis ouvrez Kuzu pour découvrir les établissements autour de vous.</p>
+          </div>
+        </div>
+
+        <div class="banner" style="margin-top: 32px;">
+          <div>
+            <h3 data-i18n="ios_title">Sur iPhone (iOS) ou propriétaire d'hôtel ?</h3>
+            <p data-i18n="ios_desc">
+              La version iOS est en préparation. En attendant, les testeurs Android peuvent installer l'APK dès maintenant et les propriétaires peuvent nous contacter pour référencer leur établissement.
+            </p>
+          </div>
+          <a href="https://github.com/esQmo/kuzu-releases/releases/latest/download/kuzu-release.apk" class="btn btn-primary" data-download-apk data-i18n="ios_cta">
+            Télécharger la dernière version
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-kicker" data-i18n="faq_kicker">Questions fréquentes</span>
+          <h2 data-i18n="faq_title">Réponses rapides pour les testeurs et utilisateurs</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary data-i18n="faq_1_q">Pourquoi Android affiche-t-il un avertissement lors de l'installation ?</summary>
+            <p data-i18n="faq_1_a">C'est le message standard d'Android pour toute application téléchargée en dehors du Google Play Store. L'APK officiel de Kuzu est compilé automatiquement sur GitHub Actions et signé numériquement.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="faq_2_q">Comment mettre à jour Kuzu quand une nouvelle version sort ?</summary>
+            <p data-i18n="faq_2_a">Téléchargez simplement la nouvelle version depuis ce site et installez-la par-dessus l'ancienne : vos favoris et votre compte restent conservés.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="faq_3_q">Puis-je réserver sans payer en ligne ?</summary>
+            <p data-i18n="faq_3_a">Oui, de nombreux établissements acceptent le paiement sur place à l'arrivée, en plus des options Mobile Money.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="faq_4_q">Comment signaler un bug ou proposer un hôtel ?</summary>
+            <p data-i18n="faq_4_a">Vous pouvez ajouter un hôtel directement depuis le bouton + sur la carte dans l'application, ou ouvrir un retour via GitHub / support.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div data-i18n="footer_copy">© 2026 Kuzu. Découverte et réservation d'hébergements.</div>
+      <div class="footer-links">
+        <a href="privacy.html" data-i18n="footer_privacy">Confidentialité &amp; Conditions</a>
+        <a href="https://github.com/esQmo/kuzu-releases/releases" target="_blank" rel="noopener" data-i18n="footer_releases">Versions GitHub</a>
+        <a href="https://github.com/esQmo/kuzu-releases/issues" target="_blank" rel="noopener" data-i18n="footer_contact">Support &amp; Testeurs</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
