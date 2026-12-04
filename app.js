@@ -15,7 +15,7 @@ const TRANSLATIONS = {
     hero_badge_fallback: "Bêta Android disponible",
     hero_title: "Trouvez et réservez des hôtels autour de vous.",
     hero_subtitle:
-      "Kuzu vous permet de repérer des hébergements abordables sur la carte, comparer les tarifs nuitée ou passage, payer par Mobile Money ou sur place, et réserver en quelques secondes.",
+      "Kuzu vous permet de repérer des hébergements abordables sur la carte, comparer les tarifs, payer par Mobile Money ou sur place, et réserver en quelques secondes.",
     hero_cta_download: "Télécharger l'APK Android",
     hero_cta_install: "Guide d'installation",
     hero_cta_github: "Notes de version",
@@ -23,8 +23,8 @@ const TRANSLATIONS = {
     hero_chip_payment: "M-Pesa, Orange Money, Airtel Money, Afrimoney & Espèces",
     hero_chip_offline: "Carte interactive & mode hors ligne",
 
-    mock_card_badge: "HÔTEL • PASSAGE",
-    mock_card_sub: "à 1,4 km • 6 min • Mobile Money & Sur place",
+    mock_card_badge: "HÔTEL",
+    mock_card_sub: "à 1,4 km • 6 min • Mobile Money & cash",
     mock_card_cta: "Voir les détails & réserver",
 
     feat_kicker: "Pourquoi Kuzu",
@@ -37,7 +37,7 @@ const TRANSLATIONS = {
     feat_3_title: "Recherche ultra-précise",
     feat_3_desc: "Trouvez exactement ce qu'il vous faut grâce aux filtres avancés.",
     feat_4_title: "Ajoutez ou revendiquez votre lieu",
-    feat_4_desc: "La communauté et les propriétaires peuvent ajouter un établissement ou le revendiquer pour gérer réservations et tarifs.",
+    feat_4_desc: "Les utilisateurs et les propriétaires peuvent ajouter un établissement ou le revendiquer pour gérer les réservations et les tarifs.",
 
     shots_kicker: "Aperçu de l'application",
     shots_title: "Une interface claire, fluide et pensée pour le mobile.",
