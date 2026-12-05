@@ -4,14 +4,16 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kuzu — Trouvez et réservez hôtels &amp; passages sur Android</title>
+  <title>Kuzu — Trouvez et réservez hôtels à proximité</title>
   <meta name="description"
     content="Découvrez les hôtels, motels et passages abordables autour de vous. Réservez sur Android avec Mobile Money ou paiement sur place." />
   <meta property="og:title" content="Kuzu — Hôtels, motels et passages" />
   <meta property="og:description"
-    content="Téléchargez l'APK Android officiel de Kuzu pour explorer la carte, comparer les tarifs et réserver." />
+    content="Téléchargez l'APK Android de Kuzu pour explorer les établissements, comparer les tarifs et réserver." />
   <meta property="og:type" content="website" />
   <link rel="icon" type="image/svg+xml" href="assets/kuzu-logo.svg" />
+  <link rel="shortcut icon" type="image/svg+xml" href="assets/kuzu-logo.svg" />
+  <link rel="apple-touch-icon" href="assets/kuzu-logo.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -38,10 +40,10 @@
       </nav>
 
       <div class="nav-actions">
-        <div class="lang-switch" role="group" aria-label="Language">
+        <!-- <div class="lang-switch" role="group" aria-label="Language">
           <button type="button" class="lang-btn active" data-lang="fr">FR</button>
           <button type="button" class="lang-btn" data-lang="en">EN</button>
-        </div>
+        </div> -->
         <a href="https://github.com/esQmo/kuzu-releases/releases/latest/download/kuzu-release.apk"
           class="btn btn-primary btn-sm" data-download-apk data-i18n="nav_download">
           Télécharger
@@ -60,10 +62,10 @@
             <span id="release-pill-text" data-i18n="hero_badge_fallback">Bêta Android disponible</span>
           </div>
 
-          <h1 data-i18n="hero_title">Trouvez et réservez des hôtels autour de vous.</h1>
+          <h1 data-i18n="hero_title">Trouvez et réservez des hôtels à proximité.</h1>
           <p class="hero-subtitle" data-i18n="hero_subtitle">
-            Kuzu vous aide à découvrir des hébergements abordables, consulter les tarifs nuitée ou passage, payer par
-            Mobile Money ou sur place, et réserver en quelques clics.
+            Kuzu vous aide à découvrir des hébergements abordables, consulter les tarifs, payer par
+            Mobile Money ou en cash, et réserver en quelques clics.
           </p>
 
           <div class="hero-cta-row">
@@ -81,7 +83,7 @@
           </div>
 
           <div class="cta-sub">
-            <span id="apk-meta-line">kuzu-release.apk</span>
+            <span id="apk-meta-line">kuzu-android-release.apk</span>
             <span class="cta-sep" aria-hidden="true">•</span>
             <a id="release-notes-link" href="https://github.com/esQmo/kuzu-releases/releases" target="_blank"
               rel="noopener" style="color: var(--primary); font-weight: 600;" data-i18n="hero_cta_github">
@@ -89,44 +91,44 @@
             </a>
           </div>
 
+          <div class="phone-stage">
+            <div class="phone-frame">
+              <div class="phone-notch" aria-hidden="true"></div>
+              <img src="assets/screenshots/hero-map.png" alt="Kuzu Android app map preview" class="phone-real-img"
+                data-screenshot />
+              <div class="phone-placeholder" data-fallback>
+                <div class="mock-map-grid">
+                  <div class="mock-pin-row">
+                    <span class="mock-pin teal">$25</span>
+                    <span class="mock-pin">$45</span>
+                  </div>
+                  <div class="mock-pin-row" style="justify-content: center;">
+                    <span class="mock-pin bronze">$15 Passage</span>
+                  </div>
+                  <div class="mock-pin-row">
+                    <span class="mock-pin">$60</span>
+                    <span class="mock-pin teal">$30</span>
+                  </div>
+                </div>
+                <div class="mock-sheet">
+                  <div class="mock-sheet-handle"></div>
+                  <div class="mock-cover">
+                    <span data-i18n="mock_card_badge">HÔTEL • PASSAGE</span>
+                    <span>★ 4.7</span>
+                  </div>
+                  <div class="mock-title">Hôtel Central</div>
+                  <div class="mock-sub" data-i18n="mock_card_sub">à 1.4 km • 6 min • Mobile Money &amp; Sur place</div>
+                  <div class="mock-cta" data-i18n="mock_card_cta">Voir détails &amp; réserver</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
           <div class="hero-meta-badges">
             <span class="meta-chip" data-i18n="hero_chip_android">Android 5.0+</span>
             <span class="meta-chip" data-i18n="hero_chip_payment">M-Pesa, Orange Money, Airtel Money, Afrimoney &
               Cash</span>
             <span class="meta-chip" data-i18n="hero_chip_offline">Carte interactive &amp; mode hors ligne</span>
-          </div>
-        </div>
-
-        <div class="phone-stage">
-          <div class="phone-frame">
-            <div class="phone-notch" aria-hidden="true"></div>
-            <img src="assets/screenshots/hero-map.png" alt="Kuzu Android app map preview" class="phone-real-img"
-              data-screenshot />
-            <div class="phone-placeholder" data-fallback>
-              <div class="mock-map-grid">
-                <div class="mock-pin-row">
-                  <span class="mock-pin teal">$25</span>
-                  <span class="mock-pin">$45</span>
-                </div>
-                <div class="mock-pin-row" style="justify-content: center;">
-                  <span class="mock-pin bronze">$15 Passage</span>
-                </div>
-                <div class="mock-pin-row">
-                  <span class="mock-pin">$60</span>
-                  <span class="mock-pin teal">$30</span>
-                </div>
-              </div>
-              <div class="mock-sheet">
-                <div class="mock-sheet-handle"></div>
-                <div class="mock-cover">
-                  <span data-i18n="mock_card_badge">HÔTEL • PASSAGE</span>
-                  <span>★ 4.7</span>
-                </div>
-                <div class="mock-title">Hôtel Central</div>
-                <div class="mock-sub" data-i18n="mock_card_sub">à 1.4 km • 6 min • Mobile Money &amp; Sur place</div>
-                <div class="mock-cta" data-i18n="mock_card_cta">Voir détails &amp; réserver</div>
-              </div>
-            </div>
           </div>
         </div>
       </div>
@@ -138,8 +140,8 @@
         <div class="section-header">
           <span class="section-kicker" data-i18n="feat_kicker">Pourquoi Kuzu</span>
           <h2 data-i18n="feat_title">Pensé pour trouver vite, comparer clairement, et réserver sans friction.</h2>
-          <p data-i18n="feat_desc">Tout ce dont vous avez besoin pour un séjour d'une nuit ou un passage de quelques
-            heures.</p>
+          <p data-i18n="feat_desc">Tout ce dont vous avez besoin pour un séjour d'une nuit ou un court séjour de
+            quelques heures.</p>
         </div>
 
         <div class="features-grid">
@@ -218,7 +220,7 @@
                 <span style="font-size: 0.78rem;">screen-booking.png</span>
               </div>
             </div>
-            <h4 data-i18n="shot_3_title">Nuitée ou Passage</h4>
+            <h4 data-i18n="shot_3_title">Nuitée ou court séjour</h4>
             <p data-i18n="shot_3_desc">Choix des dates, type de chambre et paiement en 3 étapes.</p>
           </div>
 
@@ -274,10 +276,10 @@
 
         <div class="banner" style="margin-top: 32px;">
           <div>
-            <h3 data-i18n="ios_title">Sur iPhone (iOS) ou propriétaire d'hôtel ?</h3>
+            <h3 data-i18n="ios_title">Sur iPhone (iOS)</h3>
             <p data-i18n="ios_desc">
-              La version iOS est en préparation. En attendant, les testeurs Android peuvent installer l'APK dès
-              maintenant et les propriétaires peuvent nous contacter pour référencer leur établissement.
+              La version iOS n'est pas encore disponible. En attendant, les testeurs Android peuvent installer l'APK dès
+              maintenant.
             </p>
           </div>
           <a href="https://github.com/esQmo/kuzu-releases/releases/latest/download/kuzu-release.apk"
@@ -301,14 +303,15 @@
             <summary data-i18n="faq_1_q">Pourquoi Android affiche-t-il un avertissement lors de l'installation ?
             </summary>
             <p data-i18n="faq_1_a">C'est le message standard d'Android pour toute application téléchargée en dehors du
-              Google Play Store. L'APK officiel de Kuzu est compilé automatiquement sur GitHub Actions et signé
+              Google Play Store. L'APK officiel de Kuzu est compilé automatiquement et signé
               numériquement.</p>
           </details>
 
           <details class="faq-item">
             <summary data-i18n="faq_2_q">Comment mettre à jour Kuzu quand une nouvelle version sort ?</summary>
-            <p data-i18n="faq_2_a">Téléchargez simplement la nouvelle version depuis ce site et installez-la par-dessus
-              l'ancienne : vos favoris et votre compte restent conservés.</p>
+            <p data-i18n="faq_2_a">Téléchargez simplement la nouvelle version depuis ce site ou via l'Assistant
+              d'installation intégré et installez-la par-dessus l'ancienne: vos favoris et votre compte restent
+              conservés.</p>
           </details>
 
           <details class="faq-item">
@@ -318,9 +321,9 @@
           </details>
 
           <details class="faq-item">
-            <summary data-i18n="faq_4_q">Comment signaler un bug ou proposer un hôtel ?</summary>
+            <summary data-i18n="faq_4_q">Comment proposer un nouvel établissement ?</summary>
             <p data-i18n="faq_4_a">Vous pouvez ajouter un hôtel directement depuis le bouton + sur la carte dans
-              l'application, ou ouvrir un retour via GitHub / support.</p>
+              l'application et suivre les instructions</p>
           </details>
         </div>
       </div>
@@ -329,7 +332,7 @@
 
   <footer>
     <div class="container footer-inner">
-      <div data-i18n="footer_copy">© 2026 Kuzu. Découverte et réservation d'hébergements.</div>
+      <div data-i18n="footer_copy">© 2026 esQmo solutions</div>
       <div class="footer-links">
         <a href="privacy.html" data-i18n="footer_privacy">Confidentialité &amp; Conditions</a>
         <a href="https://github.com/esQmo/kuzu-releases/releases" target="_blank" rel="noopener"
