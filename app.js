@@ -15,7 +15,7 @@ const TRANSLATIONS = {
     hero_badge_fallback: "Bêta Android disponible",
     hero_title: "Trouvez et réservez des hôtels à proximité",
     hero_subtitle:
-      "Kuzu vous permet de repérer des hébergements abordables sur la carte, comparer les tarifs, payer par Mobile Money ou sur place, et réserver en quelques secondes.",
+      "Kuzu vous aide à repérer et découvrir des hébergements abordables à proximité, comparer les tarifs et réserver en quelques secondes.",
     hero_cta_download: "Télécharger l'APK Android",
     hero_cta_install: "Guide d'installation",
     hero_cta_github: "Notes de version",
